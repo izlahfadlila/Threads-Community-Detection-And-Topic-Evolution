@@ -1,0 +1,19 @@
+﻿quarter,username,community_id,in_strength,out_strength,pagerank,betweenness_normalized,frekuensi_menang_rank1,stabilitas_rank1,frekuensi_top3,stabilitas_top3,frekuensi_top5,stabilitas_top5,frekuensi_top10,stabilitas_top10,mean_rank,std_rank,best_rank,worst_rank,mean_kol_score,kategori_stabilitas
+Q4_2025,zulhilmi.yahya,2,294.0,22.0,0.023256,0.010637,25,1.0,25,1.0,25,1.0,25,1.0,1.0,0.0,1,1,0.9848,Sangat Stabil (Dominan Rank #1)
+Q4_2025,ismailidrisflasimo,5,259.0,31.0,0.019455,0.004627,0,0.0,22,0.88,24,0.96,25,1.0,2.52,0.96,2,6,0.7089,Stabil (Konsisten Top 5)
+Q4_2025,ganiprompt,17,252.0,110.0,0.014127,0.006072,0,0.0,14,0.56,23,0.92,25,1.0,3.64,1.22,2,7,0.6658,Stabil (Konsisten Top 5)
+Q4_2025,putuhpjati,6,291.0,6.0,0.012678,0.003894,0,0.0,4,0.16,19,0.76,25,1.0,5.0,1.8,2,8,0.6207,Cukup Stabil (Konsisten Top 10)
+Q4_2025,chandraa_m_,3,228.0,8.0,0.022661,0.000246,0,0.0,6,0.24,17,0.68,24,0.96,5.6,2.61,2,12,0.5907,Cukup Stabil (Konsisten Top 10)
+Q4_2025,apoxicam,0,53.0,11.0,0.004166,0.010493,0,0.0,3,0.12,6,0.24,10,0.4,13.28,8.71,2,30,0.4359,Sensitif terhadap Bobot
+Q4_2025,ikramarki,4,189.0,11.0,0.019982,9.8e-05,0,0.0,0,0.0,3,0.12,17,0.68,9.36,3.09,4,18,0.5042,Sensitif terhadap Bobot
+Q4_2025,alexchristiano.id,2,2.0,4.0,0.000971,0.010188,0,0.0,1,0.04,3,0.12,6,0.24,23.04,15.58,3,58,0.324,Sensitif terhadap Bobot
+Q4_2025,gajihub,8,199.0,6.0,0.019539,0.000207,0,0.0,0,0.0,2,0.08,21,0.84,8.32,2.44,5,15,0.5117,Cukup Stabil (Konsisten Top 10)
+Q4_2025,rachm_an78,7,307.0,0.0,0.005844,0.0,0,0.0,0,0.0,2,0.08,8,0.32,12.16,5.42,5,27,0.4188,Sensitif terhadap Bobot
+Q4_2025,adjie.apk,31,80.0,57.0,0.004935,0.008087,0,0.0,0,0.0,1,0.04,6,0.24,14.24,6.31,5,26,0.4039,Sensitif terhadap Bobot
+Q4_2025,beygalore,15,240.0,18.0,0.017109,5.3e-05,0,0.0,0,0.0,0,0.0,20,0.8,8.56,3.32,6,20,0.5153,Cukup Stabil (Konsisten Top 10)
+Q4_2025,kevin_budiawan,19,104.0,64.0,0.015233,0.005233,0,0.0,0,0.0,0,0.0,19,0.76,9.68,3.46,6,19,0.4967,Sensitif terhadap Bobot
+Q4_2025,franky_alfredo,9,308.0,0.0,0.005139,0.0,0,0.0,0,0.0,0,0.0,6,0.24,13.6,5.64,6,30,0.4094,Sensitif terhadap Bobot
+Q4_2025,triftyqurrotaaini,14,151.0,5.0,0.016457,1.5e-05,0,0.0,0,0.0,0,0.0,7,0.28,13.8,3.43,9,23,0.4082,Sensitif terhadap Bobot
+Q4_2025,prof.andre_alexsandro,12,265.0,0.0,0.005099,0.0,0,0.0,0,0.0,0,0.0,2,0.08,16.0,5.48,9,31,0.3622,Sensitif terhadap Bobot
+Q4_2025,her.manto.007,31,2.0,3.0,0.000206,0.006196,0,0.0,0,0.0,0,0.0,3,0.12,39.36,25.16,9,94,0.192,Sensitif terhadap Bobot
+Q4_2025,bhaktinvnda,31,5.0,2.0,0.00064,0.005338,0,0.0,0,0.0,0,0.0,1,0.04,40.84,22.68,10,86,0.1758,Sensitif terhadap Bobot

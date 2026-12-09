@@ -1,0 +1,3 @@
+﻿quarter,comment_weight,reply_weight,valid_comments,valid_replies,total_interactions_without_self_loops,self_loop_comments_excluded,self_loop_replies_excluded,rows_with_blank_username_excluded,unique_edges,unique_nodes,total_comment_weight,total_reply_weight,total_weight,network_file
+Q3_2025,1.0,2.0,1358,882,2240,97,356,0,1902,1423,1358.0,1764.0,3122.0,E:\UNS\SEMESTER 7\Analisis Media Sosial\Project Ansosmed\hasil_interaksi\interaction_network_Q3_2025.csv
+Q4_2025,1.0,2.0,2272,1468,3740,366,584,0,3378,2567,2272.0,2936.0,5208.0,E:\UNS\SEMESTER 7\Analisis Media Sosial\Project Ansosmed\hasil_interaksi\interaction_network_Q4_2025.csv

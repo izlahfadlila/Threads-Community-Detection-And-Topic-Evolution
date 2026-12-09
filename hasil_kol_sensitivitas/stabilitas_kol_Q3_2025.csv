@@ -1,0 +1,14 @@
+﻿quarter,username,community_id,in_strength,out_strength,pagerank,betweenness_normalized,frekuensi_menang_rank1,stabilitas_rank1,frekuensi_top3,stabilitas_top3,frekuensi_top5,stabilitas_top5,frekuensi_top10,stabilitas_top10,mean_rank,std_rank,best_rank,worst_rank,mean_kol_score,kategori_stabilitas
+Q3_2025,uly_claire,1,203.0,61.0,0.070549,0.005749,16,0.64,25,1.0,25,1.0,25,1.0,1.56,0.82,1,3,0.8122,Sangat Stabil (Dominan Rank #1)
+Q3_2025,sunyotoinlanders,2,216.0,149.0,0.050372,0.007502,6,0.24,25,1.0,25,1.0,25,1.0,1.76,0.44,1,2,0.7888,Stabil (Konsisten Top 5)
+Q3_2025,aureli.van,4,118.0,180.0,0.037663,0.009748,3,0.12,22,0.88,25,1.0,25,1.0,2.8,0.82,1,4,0.6666,Stabil (Konsisten Top 5)
+Q3_2025,melani_r2003,0,244.0,0.0,0.022275,0.0,0,0.0,3,0.12,22,0.88,25,1.0,4.4,1.15,3,8,0.442,Stabil (Konsisten Top 5)
+Q3_2025,revacastiglione,5,92.0,3.0,0.037212,9.2e-05,0,0.0,0,0.0,18,0.72,25,1.0,5.52,1.12,4,8,0.3106,Cukup Stabil (Konsisten Top 10)
+Q3_2025,rgl.pamungkas,3,38.0,42.0,0.00644,0.005756,0,0.0,0,0.0,7,0.28,23,0.92,6.76,2.03,4,11,0.2727,Cukup Stabil (Konsisten Top 10)
+Q3_2025,ibnu.rasikh,3,17.0,13.0,0.002684,0.005209,0,0.0,0,0.0,3,0.12,17,0.68,9.4,3.16,5,18,0.2075,Sensitif terhadap Bobot
+Q3_2025,ndsbrnn,7,77.0,37.0,0.029064,0.000832,0,0.0,0,0.0,0,0.0,25,1.0,6.48,0.71,6,8,0.2746,Cukup Stabil (Konsisten Top 10)
+Q3_2025,yans_kalila_kasyaf,9,75.0,26.0,0.023638,0.000473,0,0.0,0,0.0,0,0.0,25,1.0,7.88,0.83,7,9,0.2334,Cukup Stabil (Konsisten Top 10)
+Q3_2025,harryjsisson,6,76.0,0.0,0.007995,0.0,0,0.0,0,0.0,0,0.0,21,0.84,10.48,2.83,8,20,0.1425,Cukup Stabil (Konsisten Top 10)
+Q3_2025,danyounggroup_realestate,8,75.0,0.0,0.007888,0.0,0,0.0,0,0.0,0,0.0,8,0.32,11.52,2.8,9,21,0.1406,Sensitif terhadap Bobot
+Q3_2025,digitative.id,10,71.0,0.0,0.006252,0.0,0,0.0,0,0.0,0,0.0,2,0.08,13.0,3.49,10,24,0.1271,Sensitif terhadap Bobot
+Q3_2025,jacobcalvyn,3,14.0,15.0,0.002881,0.001535,0,0.0,0,0.0,0,0.0,4,0.16,15.64,4.38,10,26,0.0833,Sensitif terhadap Bobot

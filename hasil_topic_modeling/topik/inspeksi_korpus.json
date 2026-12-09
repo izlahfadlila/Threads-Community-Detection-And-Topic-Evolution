@@ -1,0 +1,46 @@
+{
+  "total_dokumen": 3003,
+  "jumlah_kuartal": 6,
+  "distribusi_kuartal": {
+    "Q4_2025": 605,
+    "Q2_2025": 594,
+    "Q2_2026": 493,
+    "Q1_2026": 482,
+    "Q1_2025": 455,
+    "Q3_2025": 374
+  },
+  "jumlah_username_kosong": 0,
+  "jumlah_teks_kosong": 0,
+  "communities": {
+    "Q1_2025": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q1_2025\\community_Q1_2025.csv",
+      "source": "csv",
+      "exists": true
+    },
+    "Q2_2025": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q2_2025\\community_Q2_2025.csv",
+      "source": "csv",
+      "exists": true
+    },
+    "Q3_2025": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q3_2025\\community_Q3_2025.csv",
+      "source": "csv",
+      "exists": true
+    },
+    "Q4_2025": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q4_2025\\community_Q4_2025.csv",
+      "source": "csv",
+      "exists": true
+    },
+    "Q1_2026": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q1_2026\\community_Q1_2026.csv",
+      "source": "csv",
+      "exists": true
+    },
+    "Q2_2026": {
+      "path": "E:\\UNS\\SEMESTER 7\\Analisis Media Sosial\\Project Ansosmed\\hasil_network\\graph\\Q2_2026\\community_Q2_2026.csv",
+      "source": "csv",
+      "exists": true
+    }
+  }
+}

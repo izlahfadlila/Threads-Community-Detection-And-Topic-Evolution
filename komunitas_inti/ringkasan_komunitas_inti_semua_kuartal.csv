@@ -1,0 +1,339 @@
+﻿quarter,community_id,community_size,persen_populasi,total_in_strength,total_out_strength,top_3_influencers,jumlah_post_bertopic,topik_dominan_id,topik_dominan_label,persen_topik_dominan
+Q1_2025,0,68,7.42,177.0,178.0,"bryanperdana_, pak.agareda, dirhaam",4,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q1_2025,1,58,6.33,136.0,139.0,"ariya114, rizafahmi, rifkybujanabisri",25,0,"T0: Tools, Coding, Agent & Bisnis AI",56.0
+Q1_2025,2,56,6.11,63.0,63.0,"hanifmuh_, ghofarmoh_, adtyapr__",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,3,51,5.57,103.0,104.0,"amalialuvi, sshabrinass, dedy_mits",3,0,"T0: Tools, Coding, Agent & Bisnis AI",66.7
+Q1_2025,4,46,5.02,71.0,72.0,"giovanni_gallinaa, socialimpaulse, thealishasyeda",2,2,T2: Tren Viral & Postingan Singkat/EN,50.0
+Q1_2025,5,45,4.91,80.0,78.0,"domswp, khalviz, riyansyeah",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2025,6,45,4.91,67.0,64.0,"saprilpobud, eznafii, ashrafjaafar",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,7,42,4.59,60.0,60.0,"arifnovianto_id, adzkairasyalinka, ranyosli",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2025,8,40,4.37,62.0,62.0,"kanankiriwow, cyimcyimm, yana2777988",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,9,36,3.93,87.0,87.0,"anferneeck, zvonimirfras, abdiyerzhan",2,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2025,10,27,2.95,73.0,74.0,"anakstartup.id, mhdibda, azqrul_ienom",14,0,"T0: Tools, Coding, Agent & Bisnis AI",57.1
+Q1_2025,11,27,2.95,56.0,56.0,"karlkarnadi, barnothedinoo, vixvariable",2,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2025,12,23,2.51,66.0,66.0,"yudhisurogin, flowinvesthink, surianto_hardiansah",1,-1,Outlier,100.0
+Q1_2025,13,22,2.4,70.0,68.0,"billydolmen, sangruh, irvan_shandika",6,0,"T0: Tools, Coding, Agent & Bisnis AI",83.3
+Q1_2025,14,19,2.07,53.0,54.0,"harisfirda, sansgen.id, lillahiwantara",5,0,"T0: Tools, Coding, Agent & Bisnis AI",40.0
+Q1_2025,15,17,1.86,28.0,27.0,"anotechhub, wildanlazuardi, rezafebsy",5,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,16,16,1.75,34.0,32.0,"adhigunavionics, ardaputra, mahen.xyz",5,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",60.0
+Q1_2025,17,15,1.64,30.0,31.0,"novanjunaedi, arief_programmer, abun_yamin",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,18,14,1.53,14.0,14.0,"singer_kumar_nirakar_official_, smar.takku06, chhotusingh98755",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2025,19,11,1.2,11.0,11.0,"adinero.sol, cryptoscreens, akademicryptocom",12,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",83.3
+Q1_2025,20,10,1.09,13.0,13.0,"babeitu, edopudiyoraharjo, setsunayudha",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,21,10,1.09,22.0,23.0,"yogisparingga, faris.adlin, andibudichandra",10,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,22,10,1.09,27.0,26.0,"segfault_mylife, ladang.gold, yosalasiara",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q1_2025,23,10,1.09,15.0,15.0,"ramya_timon, imperfectindian, vaibhavfor",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2025,24,9,0.98,24.0,24.0,"ridwangrapher, wahyu57579, fadzilidris",13,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",46.2
+Q1_2025,25,9,0.98,30.0,32.0,"dhoni____11, ai.majination, pradiptaarco_",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2025,26,8,0.87,20.0,20.0,"roidanggara, mc.ilustration, bayu_diki_sukoko",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,27,7,0.76,14.0,13.0,"putranugrahaa__, aldinosour, februarrahman",6,0,"T0: Tools, Coding, Agent & Bisnis AI",66.7
+Q1_2025,28,7,0.76,24.0,24.0,"ikkiy_artdesign, madagascarzoom, ddindes",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,29,6,0.66,12.0,12.0,"jipraks, halofadel, fathuraw",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,30,6,0.66,17.0,17.0,"tsilahudin_, adinghamdani, ardnaiv_",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2025,31,6,0.66,7.0,7.0,"haeacademy, risangbaskara, ashira.ishak",8,0,"T0: Tools, Coding, Agent & Bisnis AI",62.5
+Q1_2025,32,5,0.55,4.0,4.0,"thecodemancer_, entreprenosaur, _4nsxu_",2,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q2_2025,0,269,17.95,299.0,296.0,"hanifmuh_, betabisnisofficial, flymetomarss",4,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q2_2025,1,107,7.14,217.0,218.0,"ardiinode, savis.zero, arhamharyadi.a",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,2,104,6.94,169.0,166.0,"uangditangan.istri, amorristabeta, bangibet",1,-1,Outlier,100.0
+Q2_2025,3,70,4.67,78.0,71.0,"iksanarisandii, cbalurama, 0x_vord",14,0,"T0: Tools, Coding, Agent & Bisnis AI",85.7
+Q2_2025,4,69,4.6,131.0,130.0,"syamsualamofficial, jullian__sp, dasnawan.ketut",2,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2025,5,60,4.0,94.0,96.0,"renninders, ayusetianingtyas, wahyo.susepto",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,6,55,3.67,149.0,156.0,"jipraks, kotaroisme, restuhaqza",17,0,"T0: Tools, Coding, Agent & Bisnis AI",64.7
+Q2_2025,7,49,3.27,351.0,349.0,"aiwack_de_gorry, kristantowt, denjepri____",16,0,"T0: Tools, Coding, Agent & Bisnis AI",93.8
+Q2_2025,8,47,3.14,124.0,128.0,"ferilalif, ngooding.id, adr.sng",16,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q2_2025,9,42,2.8,109.0,109.0,"amoortagee, mau_keliling_dunia, nadh_dheea51",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,10,41,2.74,119.0,122.0,"arifin_eff, dika220602, ansap_04",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,11,41,2.74,118.0,123.0,"aisyah.digital, rezhacozy, madaldho",12,0,"T0: Tools, Coding, Agent & Bisnis AI",83.3
+Q2_2025,12,38,2.54,112.0,110.0,"sltnnflbdllh, ekkyarmandi, sheenazien_",26,0,"T0: Tools, Coding, Agent & Bisnis AI",84.6
+Q2_2025,13,38,2.54,95.0,94.0,"rezafebsy, m4sbay, lawrencephilemon_",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,14,31,2.07,89.0,89.0,"ed.motion06, inkamdigital, mhdibda",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,15,31,2.07,57.0,55.0,"dpw.bowie, al.frmnsh_17, billalxcode_",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,16,27,1.8,32.0,31.0,"alimuakhir, belengartpit, almakhzanah",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,17,25,1.67,41.0,41.0,"purnawansenoaji_dr, amandarly, cerita_ummukef",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,18,22,1.47,36.0,36.0,"aiforcuan, aguskristianto, putuhpjati",7,0,"T0: Tools, Coding, Agent & Bisnis AI",71.4
+Q2_2025,19,21,1.4,23.0,23.0,"akademicryptocom, wahyono17, ryu_not_a_dragon",11,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2025,20,21,1.4,42.0,43.0,"dedidedi7999, abubakar.imran64, arif_darmawansetiyadi",0,,,0.0
+Q2_2025,21,20,1.33,26.0,26.0,"mahmmedfaizan7, ro_cky2566, alamkhan81015",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q2_2025,22,17,1.13,42.0,41.0,"ratih.puri.harmoni, kheyqo, azi.idris",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,23,16,1.07,46.0,45.0,"mrdharmawan_, zakymza, faris.a.y",17,0,"T0: Tools, Coding, Agent & Bisnis AI",64.7
+Q2_2025,24,15,1.0,61.0,61.0,"dankimdonat, rumiatidavid, dewichandra581",8,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,25,13,0.87,24.0,24.0,"bude_agri, hafiz_nido, andriankusumasmoro",3,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",33.3
+Q2_2025,26,12,0.8,39.0,37.0,"bapak2_suka_it, amikachoirunn, im.bqz",6,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,27,11,0.73,18.0,18.0,"za.difaa, ekafy_aichibi, widambasuni",3,0,"T0: Tools, Coding, Agent & Bisnis AI",66.7
+Q2_2025,28,8,0.53,14.0,14.0,"hendrikus_rosanly, donowhy, johnce_sby",1,-1,Outlier,100.0
+Q2_2025,29,8,0.53,25.0,26.0,"underwater_eggman, _herangga.patty_, mankojat",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,30,7,0.47,8.0,8.0,"neohistoria.id, junizardeanil, adipuratama",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2025,31,7,0.47,16.0,17.0,"vic_hasiholan, chegil_chengyii, acidsoulfat",0,,,0.0
+Q2_2025,32,7,0.47,17.0,17.0,"intansasila, nelzzzz.__, azmirshah1",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,33,6,0.4,10.0,10.0,"namhnz, cobeanbone, dann.1m41s",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,34,6,0.4,26.0,26.0,"hasanasm01, yandimul21, rumah_umma_cuan",8,-1,Outlier,50.0
+Q2_2025,35,6,0.4,5.0,5.0,"sab.zahari, _mommymeh_, asniza",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2025,36,5,0.33,8.0,8.0,"jejearzetyy, nkafriyani, arstyaneni",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,0,232,12.41,258.0,258.0,"melani_r2003, stratface86, davelighthall",0,,,0.0
+Q3_2025,1,203,10.86,280.0,278.0,"uly_claire, neni_nurainy, marisasimamora03",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,2,151,8.08,368.0,372.0,"sunyotoinlanders, dayuhartini, retnoastuti54",4,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q3_2025,3,119,6.37,280.0,279.0,"iksanarisandii, imam.learns, rgl.pamungkas",90,0,"T0: Tools, Coding, Agent & Bisnis AI",93.3
+Q3_2025,4,119,6.37,302.0,307.0,"aureli.van, zahrakusuma.ai, fotoproduk.ai",4,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,5,110,5.89,118.0,118.0,"revacastiglione, penin.jau, naniestagram_",0,,,0.0
+Q3_2025,6,85,4.55,96.0,96.0,"harryjsisson, kaivanshroff, pocketjax_jj",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,7,85,4.55,123.0,123.0,"ndsbrnn, umadnan_12, veyrianz",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,8,83,4.44,84.0,84.0,"danyounggroup_realestate, jcarlj, citizenkane2024",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,9,68,3.64,101.0,101.0,"yans_kalila_kasyaf, kangdenstudio, agnimegawati",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,10,65,3.48,73.0,73.0,"digitative.id, galuhapsari39, ummimuhammadyusufalghifari",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,11,56,3.0,68.0,68.0,"sergium, ociubotaru, jitpal",3,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,12,38,2.03,42.0,42.0,"inilah_com, albertsofianarios, bubi_ngepets",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q3_2025,13,27,1.44,32.0,32.0,"fahmiiireza, arsiteka.propertycustom, tehdietsmartdetox",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,14,27,1.44,29.0,29.0,"phil.lewis, jendiagammon, sketchcraft",0,,,0.0
+Q3_2025,15,21,1.12,37.0,36.0,"garrypriambudi, hendrjl, taufanfadhilah",7,0,"T0: Tools, Coding, Agent & Bisnis AI",71.4
+Q3_2025,16,20,1.07,44.0,42.0,"qfty_ah, sarmilaekasafitri, capricorn_girl022",3,0,"T0: Tools, Coding, Agent & Bisnis AI",66.7
+Q3_2025,17,18,0.96,18.0,18.0,"deviaatk, aliifolshop, asri_umi12",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,18,16,0.86,30.0,31.0,"frendi_ta, merahijau.id, siprassipras",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,19,15,0.8,22.0,20.0,"alfindigitalcom, piosantos, ig_ridho",7,0,"T0: Tools, Coding, Agent & Bisnis AI",57.1
+Q3_2025,20,15,0.8,17.0,17.0,"kucing_bubuk, adis_diiana, irdani.priyanka",1,-1,Outlier,100.0
+Q3_2025,21,14,0.75,29.0,29.0,"hotisamitis, prihatinnhak, anissaanissaamellya",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,22,14,0.75,14.0,14.0,"efline_sim, kd.harimaspratiwi, amidiahp",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,23,13,0.7,12.0,12.0,"clint_walker_, bigescotland, cmanoleart",0,,,0.0
+Q3_2025,24,10,0.54,9.0,9.0,"rusfan75, aanyuhanah023, anatjenona",0,,,0.0
+Q3_2025,25,10,0.54,9.0,9.0,"makevichmax, arfahthalib, da5idba4k3r",0,,,0.0
+Q3_2025,26,9,0.48,18.0,18.0,"outofcubes, anton.lvovych, jvannistelrooy",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,27,9,0.48,8.0,8.0,"fiina_hanum, reny9229, emhakathea",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,28,8,0.43,7.0,7.0,"otaku_anime_indonesia, allferyss_, froxy.y96",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q3_2025,29,8,0.43,13.0,13.0,"muamar.fadlil, jatmika.aji, ahmmoun",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q3_2025,30,8,0.43,7.0,7.0,"another_reign, avatar.duha, chefdilshad6773",1,4,T4: Konten Portrait Gemini AI (EN),100.0
+Q3_2025,31,7,0.37,10.0,9.0,"joonahn_ai, woodentractor, abianbiya",2,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,32,7,0.37,10.0,9.0,"ariya114, abah.brian, gilang_irsyd_",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,33,7,0.37,6.0,6.0,"erikcant0na, arya_lalu, acakiwiw",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,34,7,0.37,10.0,9.0,"zulabmm, fiq.ahmad, alf.dnl",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,35,7,0.37,12.0,12.0,"gunalirezqimauludi, ari_noana, byadiwibowo",0,,,0.0
+Q3_2025,36,6,0.32,5.0,6.0,"hanifmuh_, sebelumijab, ardiiann16",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q3_2025,37,6,0.32,6.0,6.0,"nural_syawal, putrysasmitha89, normagtolhoo",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q3_2025,38,5,0.27,5.0,5.0,"natolambert, rayrayray9996, cosmowayback",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q3_2025,39,5,0.27,4.0,4.0,"instagui14, elianearaujoo199758lindasmenum, noah.gabriel95",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,0,446,4.92,859.0,843.0,"apoxicam, rgl.pamungkas, hanifmuh_",89,0,"T0: Tools, Coding, Agent & Bisnis AI",95.5
+Q4_2025,1,347,3.83,439.0,437.0,"prithaendramiya, taryn_paramita, fadiafabiona",0,,,0.0
+Q4_2025,2,334,3.68,418.0,410.0,"zulhilmi.yahya, otakoplak, kakzel20",3,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q4_2025,3,332,3.66,377.0,364.0,"chandraa_m_, kurupati2004, arsaaadewi",0,,,0.0
+Q4_2025,4,315,3.47,349.0,339.0,"ikramarki, betyjune, estiyunho_",0,,,0.0
+Q4_2025,5,311,3.43,422.0,414.0,"ismailidrisflasimo, vee_clarisa, dheekahanie",0,,,0.0
+Q4_2025,6,292,3.22,357.0,355.0,"putuhpjati, kata_nesia_17, nikoakbar_it",5,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,7,287,3.16,321.0,314.0,"rachm_an78, epilog2025, newsaifullahrayeuk",0,,,0.0
+Q4_2025,8,282,3.11,309.0,305.0,"gajihub, krisnaadipradana, kalealeu",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,9,280,3.09,339.0,339.0,"franky_alfredo, copy.raharja, random_threads45",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,10,265,2.92,283.0,286.0,"dhansmadani56, baim_ge, cahyono.widiyanto.7",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q4_2025,11,259,2.86,303.0,303.0,"larry.tyler.98871, azurelazure, prolifewarrior1979",0,,,0.0
+Q4_2025,12,257,2.83,271.0,271.0,"prof.andre_alexsandro, srtamedeiros80, francisco.lombardo",0,,,0.0
+Q4_2025,13,249,2.75,319.0,314.0,"tikahapsariwibowo, bang_adhy_12, kaezditoebne",0,,,0.0
+Q4_2025,14,247,2.72,265.0,269.0,"triftyqurrotaaini, wahyoenee_, dapoer_tjinoenoek",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,15,244,2.69,281.0,281.0,"beygalore, victoriagotti, ashvnti",0,,,0.0
+Q4_2025,16,238,2.62,292.0,292.0,"nanangdjamaludin, heri_wijaya150522, arifhandiko",0,,,0.0
+Q4_2025,17,220,2.43,374.0,376.0,"ganiprompt, mamooy_92, sweetpapango",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,18,212,2.34,266.0,271.0,"govindarumi, hbudimannn, peacefull.bali",4,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q4_2025,19,208,2.29,317.0,319.0,"kevin_budiawan, koeladit, benks_18",0,,,0.0
+Q4_2025,20,205,2.26,212.0,212.0,"idiotencer, 55.carmencita, __pagani_",0,,,0.0
+Q4_2025,21,173,1.91,200.0,201.0,"nadhilamaharani, khairan_moms, nora.lna",0,,,0.0
+Q4_2025,22,167,1.84,218.0,218.0,"mister_kopet, thedanialafiq_, paradisoblack",3,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",66.7
+Q4_2025,23,126,1.39,210.0,213.0,"agam.saputraex, ad.armand, rafifzettaa",12,0,"T0: Tools, Coding, Agent & Bisnis AI",91.7
+Q4_2025,24,123,1.36,136.0,138.0,"lounes_ziani, tzyrocks911, agent.nullified",0,,,0.0
+Q4_2025,25,120,1.32,125.0,128.0,"fadiahalyafii, vhiendysip, jane21_03",0,,,0.0
+Q4_2025,26,110,1.21,162.0,159.0,"toolfoliooo, boris_cherny, williecubed",10,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,27,109,1.2,120.0,120.0,"agusti7266, koreharameledaak, suewarno_adi",0,,,0.0
+Q4_2025,28,105,1.16,149.0,152.0,"ind.isma, anggasuryawinata, widuri.handayani",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,29,104,1.15,119.0,119.0,"girlmomof2boss, dmatherly57, 7291jd",0,,,0.0
+Q4_2025,30,99,1.09,107.0,107.0,"mo_ve1_on, fransiscoxaverius, subarjo.548485",0,,,0.0
+Q4_2025,31,92,1.01,170.0,182.0,"adjie.apk, bhaktinvnda, ardaputra",4,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,32,90,0.99,103.0,108.0,"txttransportasiumum, adang.sp, mantan.montir",0,,,0.0
+Q4_2025,33,88,0.97,90.0,93.0,"diankomerina, media.afm, happeningbiz",11,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q4_2025,34,85,0.94,85.0,85.0,"jacquelineej, tastemytruths, junaspricht",0,,,0.0
+Q4_2025,35,84,0.93,105.0,112.0,"abi_rizalsaamar, samiyahamalinsani, ahmad_sapulah",0,,,0.0
+Q4_2025,36,75,0.83,80.0,92.0,"jogjastudent, egalicooo, fxadhiwijaya",1,-1,Outlier,100.0
+Q4_2025,37,66,0.73,69.0,72.0,"dani_hamdani3463, yuyudbahyudin, johnsonmansa",0,,,0.0
+Q4_2025,38,59,0.65,143.0,142.0,"encisandrova, erry.kreatorpemalang.real, abdoeladjiez",5,0,"T0: Tools, Coding, Agent & Bisnis AI",60.0
+Q4_2025,39,58,0.64,92.0,91.0,"thehanari, bangroseee, ys.ngrh",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,40,58,0.64,116.0,117.0,"coachichwan_, reza021061, pinnxai",4,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,41,56,0.62,91.0,92.0,"buyung_hrm, ai.poetri, shafinaumara",0,,,0.0
+Q4_2025,42,54,0.6,60.0,60.0,"wirjawan_nadineee, feliksantonius, junea.edwander",1,-1,Outlier,100.0
+Q4_2025,43,53,0.58,87.0,87.0,"adityafakhrii, vandenizar, odipramadika",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,44,46,0.51,50.0,53.0,"bangh.arto, yogiindradika, khemalakmal",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,45,41,0.45,59.0,56.0,"facestudio2025, 26indra_dj, vdkoto",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,46,40,0.44,66.0,66.0,"akapoet, polly_dreadful, floofypinktoebeanz",0,,,0.0
+Q4_2025,47,40,0.44,60.0,61.0,"woro.trisa, rynt0t, aaaaan.nisa",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,48,30,0.33,32.0,32.0,"agthtamaraa, sucirahma8, wnddp__",0,,,0.0
+Q4_2025,49,28,0.31,35.0,36.0,"carmelia_beerich, dit.hawe, qih_faqih",0,,,0.0
+Q4_2025,50,25,0.28,46.0,47.0,"saefflllh, anungkusuma, awalitaufiqi",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,51,25,0.28,27.0,27.0,"emas.kuantan, dolly_nicci, itznamyz",0,,,0.0
+Q4_2025,52,24,0.26,38.0,39.0,"_ellenmelon05, vyavi, budekade",0,,,0.0
+Q4_2025,53,23,0.25,46.0,46.0,"fendydragneel, mochoebayrozan, raditya_olshopp",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q4_2025,54,22,0.24,25.0,25.0,"misaellanderos, helen_estrin, zellski",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,55,21,0.23,29.0,29.0,"t1rex__, diksi_jimmy, aby.noor.muhammad",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,56,20,0.22,19.0,20.0,"fxhendra.ia.sumakud, degusanggapradana, lalaport13",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,57,19,0.21,24.0,24.0,"tribow6, iam_vasudeva, arianne_0321_",17,4,T4: Konten Portrait Gemini AI (EN),100.0
+Q4_2025,58,19,0.21,29.0,32.0,"rzkydhani, mboisgeng, theamah_",7,0,"T0: Tools, Coding, Agent & Bisnis AI",85.7
+Q4_2025,59,17,0.19,27.0,27.0,"apeyunus, ianezekiel_, hdaniel01",0,,,0.0
+Q4_2025,60,16,0.18,20.0,20.0,"softwareandcoffee, vivainio, alyssapowell03",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,61,15,0.17,20.0,20.0,"hilma_nadia11, ahsimmuhammad, isa_full69",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,62,15,0.17,24.0,24.0,"rama_dika_biz, sdqryan, 16_rizky",0,,,0.0
+Q4_2025,63,14,0.15,16.0,16.0,"van_for_sports_, bakaryjumah, iconic_industr88",0,,,0.0
+Q4_2025,64,14,0.15,33.0,33.0,"kumlai_narak, boutiq_she, gifkea_su0304",5,2,T2: Tren Viral & Postingan Singkat/EN,80.0
+Q4_2025,65,14,0.15,22.0,22.0,"gordxrohit, adivirtually, bro_john2026",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,66,13,0.14,12.0,12.0,"refimilado, masjhonarif87, esameramera",0,,,0.0
+Q4_2025,67,13,0.14,12.0,12.0,"emkayidzwan, __akmal__tenxltze, asraff26",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,68,13,0.14,14.0,14.0,"arhamhikam, bebimamilady, andri.lucky7",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,69,12,0.13,11.0,11.0,"smcaruso, raccunnie, ali703919",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,70,12,0.13,11.0,11.0,"feovle, drive.fast.334, ardiansyah_0191",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q4_2025,71,12,0.13,19.0,19.0,"atii_dytii, amastah09, atikahpuja_",0,,,0.0
+Q4_2025,72,11,0.12,10.0,10.0,"casablancaworks, apaa_house, bozsaja",0,,,0.0
+Q4_2025,73,11,0.12,16.0,16.0,"mapelai_official, muna.sifah.5494, amir_elfaton",2,-1,Outlier,50.0
+Q4_2025,74,11,0.12,17.0,17.0,"little_hakr, agentnaeemmeh, bryan.manuele",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,75,10,0.11,9.0,9.0,"padila2325, darliman_darliman, earlgreyteaaaaaaaa",0,,,0.0
+Q4_2025,76,10,0.11,9.0,9.0,"isabella_yaaa, gu_yono52, gunalankramiah",2,4,T4: Konten Portrait Gemini AI (EN),100.0
+Q4_2025,77,9,0.1,13.0,13.0,"fahmiiireza, rafi.1xx, ardevid.my.id",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,78,9,0.1,15.0,15.0,"krishu.xa, _soulesss_._, a.nni.x",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,79,8,0.09,7.0,7.0,"tech.mada, cofren707, 4.ssdy",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,80,7,0.08,7.0,7.0,"maipurper, taka.chan01, jad_depauli",0,,,0.0
+Q4_2025,81,7,0.08,6.0,6.0,"natalijaugrina, jonathanbradleyverville, jame.sgang64",1,4,T4: Konten Portrait Gemini AI (EN),100.0
+Q4_2025,82,7,0.08,6.0,6.0,"__rakhmmaa, fa_aly7, bilqisyoon",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,83,7,0.08,7.0,7.0,"mutadisaputra, wahy_hidayat, agoes_k10",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,84,7,0.08,6.0,6.0,"sykmanurmanto, itrijendro, brahayuni",0,,,0.0
+Q4_2025,85,6,0.07,5.0,5.0,"nigelyo.ng, chiuy.au, dennischiuten",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,86,6,0.07,7.0,7.0,"eldhi.yo, rlyfatima, eikichionizuka_kw",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,87,6,0.07,5.0,5.0,"aliansari0, dejanzegarac, fab.ico",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,88,6,0.07,12.0,12.0,"ekasatrp, durpilsz, masbewok__",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q4_2025,89,6,0.07,5.0,5.0,"abrahamsafrin, al.exsa814, alyaaja105",0,,,0.0
+Q4_2025,90,6,0.07,7.0,7.0,"yukapero_com_tech, pizza0502, lanstheprodigy",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,91,6,0.07,8.0,8.0,"jevarafurniture, baggies_import, danangauditr",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,92,5,0.06,7.0,7.0,"eksdesigns, alankreeta.designs, beauandliz",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,93,5,0.06,4.0,4.0,"argitendo, alaqsarw, giyaibo",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,94,5,0.06,6.0,6.0,"deviaatk, btari_makeupart, deny_chusumawati",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q4_2025,95,5,0.06,6.0,6.0,"itsmarisol.ai, chloemmichele, i.am.kristen.beck",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q4_2025,96,5,0.06,7.0,7.0,"nurul_octavi05, maliyaa88, bberrymuffinnn",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,97,5,0.06,4.0,4.0,"kontenhustle, intanshr13, laireviaras",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,98,5,0.06,4.0,4.0,"drakobangz1865, ironheavenz, adrianlozada_",0,,,0.0
+Q4_2025,99,5,0.06,6.0,6.0,"kak.deedee, jurigkatulampah, y0w9ha",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q4_2025,100,5,0.06,9.0,9.0,"mixxdblakk, lilygamer112504, thaha_fauzi_fadli",0,,,0.0
+Q1_2026,0,146,6.62,166.0,155.0,"irwansyah.2929, by.rinkirana, 2chstily",1,-1,Outlier,100.0
+Q1_2026,1,122,5.54,135.0,136.0,"marvin_gifari, adrianleoh, riyadinsofyan",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,2,114,5.17,128.0,130.0,"mulaibareng_alsyy, anprar_store, alexandro_adityo",5,0,"T0: Tools, Coding, Agent & Bisnis AI",80.0
+Q1_2026,3,111,5.04,235.0,236.0,"sumopodcloud, ibnu.rasikh, brokariim",16,0,"T0: Tools, Coding, Agent & Bisnis AI",93.8
+Q1_2026,4,90,4.08,164.0,163.0,"elegant_pulse, __cookiellyta__, _batiktulismadura",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,5,87,3.95,148.0,148.0,"ss.jazila, rezamrf.gr, atasnamadebu",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,6,76,3.45,150.0,149.0,"koeladit, arifperdana_, hajarsabrani",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,7,69,3.13,118.0,118.0,"yerartbro, tricuspid_vibes, viviwondaa",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,8,68,3.09,77.0,77.0,"adanghd, yan_xo9, turboai.id",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q1_2026,9,66,2.99,86.0,86.0,"arief_priyono, aksip27, namiciiiaa",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,10,65,2.95,149.0,144.0,"yudistiraashadi, saresselva, abi.mangku",8,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,11,61,2.77,77.0,77.0,"sunyotoinlanders, asih_kamat, handayani_atmawijya",1,-1,Outlier,100.0
+Q1_2026,12,55,2.5,76.0,75.0,"media.afm, heri_subakti, dylan_wab",8,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",50.0
+Q1_2026,13,50,2.27,133.0,133.0,"isparmo.ir, equan_p, my.prabowo",6,0,"T0: Tools, Coding, Agent & Bisnis AI",83.3
+Q1_2026,14,47,2.13,51.0,52.0,"argitendo, sibolangillahi, iamnishantjha",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,15,46,2.09,83.0,83.0,"nadiaamalia, johan_sulianto, logika.proteksi",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,16,38,1.72,69.0,70.0,"mister_kopet, asiffkameel, enigmakod",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,17,37,1.68,70.0,70.0,"rohit_aicreator, si_encunk, ern_akusuma",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q1_2026,18,35,1.59,53.0,54.0,"mk_wiro, afinifr, armyswan_",2,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",50.0
+Q1_2026,19,34,1.54,65.0,65.0,"naza_let, cikgu_wan_data, tuanuzma",1,-1,Outlier,100.0
+Q1_2026,20,31,1.41,44.0,44.0,"hiighbiiscus, an_illimitable_star, millimoonblood",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,21,30,1.36,107.0,107.0,"faridaindriastuti, tobiasarc, febriadhaa",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,22,28,1.27,101.0,105.0,"billy_igirisa, agusibrahim__, gungdikaebs",4,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,23,27,1.23,71.0,71.0,"lexyalx, bottegavalencia, ikbenjojoo",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q1_2026,24,26,1.18,71.0,71.0,"jaane_mann711, aanapraanthan2021, ajayanarunkumar",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,25,23,1.04,70.0,71.0,"adinata_x, galih.pratama, redodo.me",12,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,26,23,1.04,66.0,66.0,"underwater_eggman, hendro.one, _fery62",2,-1,Outlier,100.0
+Q1_2026,27,21,0.95,21.0,21.0,"noonecares, _insta.clouds, _c7ariza",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,28,21,0.95,31.0,33.0,"mazizhi, _indraa__, oclixs",1,-1,Outlier,100.0
+Q1_2026,29,19,0.86,44.0,43.0,"yayandylan, createwithirvan, papadigitalpreneurs",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,30,17,0.77,18.0,18.0,"infopendik, abesurur, pinemmahadi",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,31,17,0.77,83.0,83.0,"indralogy_, mitralidia_, ahen2545",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,32,15,0.68,24.0,24.0,"vbjkkkka, ditastore.co.id, adeak_barr",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,33,14,0.64,13.0,13.0,"teachervironica, embun_is_my_mother_nickname, eyka_wasilan",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,34,14,0.64,40.0,40.0,"neuisftrrr___, noyyyla___, nurul_syabani94",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,35,14,0.64,21.0,21.0,"raghutamaa, melamust, skyandsea.id",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,36,13,0.59,25.0,25.0,"mutadisaputra, mufliharossi, acountdisabble",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,37,13,0.59,29.0,31.0,"qalewid, gybran_alvonso, muizwhy",3,-1,Outlier,66.7
+Q1_2026,38,11,0.5,39.0,39.0,"sarah_j_a_n_e, chasingcloudsza, jerzgirl263",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,39,10,0.45,11.0,11.0,"g.shyama9692, chinnirachakonda, garlapallyraju",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,40,10,0.45,33.0,35.0,"akululuskerja, chairunisatije, heyamarilla",4,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,41,10,0.45,24.0,24.0,"cahhinnnn, tio_arci, yoikithari7",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,42,10,0.45,25.0,25.0,"fakta_unik25, alipdev, azkanya_azka",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,43,10,0.45,14.0,14.0,"reezky11, _imronf, ainulghurri99",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,44,10,0.45,11.0,11.0,"the.dotmatrix, nur.yuliantoro, abu.ukkaasyah",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,45,9,0.41,21.0,21.0,"mfadlanm, arief.a.putra, fennofaryanto",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,46,9,0.41,11.0,11.0,"ericcabahugofficial, medwin_truefaith, armimillare",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,47,9,0.41,22.0,23.0,"iwnefnd, exyezedev, sg.prime_",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,48,9,0.41,12.0,12.0,"nuklindana, adit_rus, yarachman",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,49,8,0.36,9.0,9.0,"myudn, cccp_1922_ok, huntfinds660",0,,,0.0
+Q1_2026,50,8,0.36,9.0,9.0,"bintang.hipnoterapi, aditya_rama78, adicool02",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,51,8,0.36,7.0,7.0,"miikeeramos, david_stoneham1975, eld0430",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,52,8,0.36,14.0,14.0,"abbie_rohiq, ivan_dharmawan, negara_komedi",1,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q1_2026,53,8,0.36,14.0,14.0,"prammujiarif, rfxlamia, odipramadika",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,54,8,0.36,9.0,9.0,"teguholix, shifu_zonnk, anantaalwy01",1,-1,Outlier,100.0
+Q1_2026,55,7,0.32,14.0,14.0,"adit_widodoputra, nurabdianaa, thariqism",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,56,7,0.32,16.0,16.0,"sugihakim, annecy.fox, catherineffendy",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,57,7,0.32,17.0,17.0,"hariprayudha_, _dzx8_, avinindita",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,58,6,0.27,14.0,14.0,"anwarsofii, vickryab, akmalmmm_",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,59,6,0.27,11.0,11.0,"its.korah, carmenwhite_author, frostysnowpickle",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,60,6,0.27,5.0,5.0,"folkyogya, aarif.0112, andryhahah4",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,61,5,0.23,4.0,4.0,"cbasemaster, dni.chua26, doctorfrst",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,62,5,0.23,4.0,4.0,"ilhamakbariam, abdillahakbar007, aksatrialoka",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q1_2026,63,5,0.23,4.0,4.0,"cyberberita, _firdauszainuri, hyfadhh",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q1_2026,64,5,0.23,14.0,14.0,"haze_knitz, sweety_henderson, coffeesusu21",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,65,5,0.23,6.0,6.0,"bobby_harris, crazyfourandnomore, boo98700",1,2,T2: Tren Viral & Postingan Singkat/EN,100.0
+Q1_2026,66,5,0.23,6.0,6.0,"singgih.ard, irhanhisyam, arif.bi",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,0,172,5.48,288.0,281.0,"oneprojek.id, putridwiarumsari, rapietstech",5,0,"T0: Tools, Coding, Agent & Bisnis AI",60.0
+Q2_2026,1,167,5.32,437.0,440.0,"brotov, theofanus_3542, teknsains",4,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",75.0
+Q2_2026,2,146,4.65,424.0,422.0,"lena_lady01, i_am_tarot_reader, _indv3",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,3,137,4.36,238.0,237.0,"saprilpobud, ibuuk_abiiw24, thisissholihin",4,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q2_2026,4,119,3.79,183.0,183.0,"tetopkj_16, andri.salim88, andiajaarchitect",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q2_2026,5,91,2.9,298.0,305.0,"_rupadana, ianfebi01, bynara.ai",13,0,"T0: Tools, Coding, Agent & Bisnis AI",92.3
+Q2_2026,6,89,2.83,125.0,124.0,"pondokmunzir, daf.davl, mustainruddin",5,0,"T0: Tools, Coding, Agent & Bisnis AI",60.0
+Q2_2026,7,86,2.74,157.0,151.0,"mytraceroute, archive.egan, cocolmeol",9,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,8,83,2.64,311.0,299.0,"ibnu.rasikh, kakafadfad, adekgandi",17,0,"T0: Tools, Coding, Agent & Bisnis AI",70.6
+Q2_2026,9,80,2.55,108.0,107.0,"biangproject, jannes_sitompul, alberyusava",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,10,78,2.48,132.0,130.0,"raymondchins, _wirnat, anggitmg_",8,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,11,77,2.45,231.0,227.0,"stolenhourdev, ikhromioktafiandi, etarina1701",18,0,"T0: Tools, Coding, Agent & Bisnis AI",83.3
+Q2_2026,12,77,2.45,157.0,149.0,"rizki.dev09, o.dinee333, acox__x",7,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,13,75,2.39,114.0,111.0,"muhammadnurramadhanxf, hobon.id, pesan_untuk_versi_kecilku",2,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",50.0
+Q2_2026,14,74,2.36,80.0,81.0,"megatron_trans, rahmathidayat4.6, thaben99",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,15,72,2.29,189.0,172.0,"hola.aya, bagusdipra, army_alghifari",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,16,71,2.26,272.0,279.0,"iwnefnd, oriza.ahmad, rafifrhdtm",15,0,"T0: Tools, Coding, Agent & Bisnis AI",86.7
+Q2_2026,17,70,2.23,181.0,194.0,"muhammadari27, suhz.me, hernadiakbar",6,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,18,68,2.17,196.0,192.0,"bisnix.id, industry.co.id, wahidilasp",12,0,"T0: Tools, Coding, Agent & Bisnis AI",91.7
+Q2_2026,19,65,2.07,175.0,176.0,"khaerelhafidz, jj_71616, muhfarrasafif_",6,-1,Outlier,66.7
+Q2_2026,20,64,2.04,220.0,234.0,"muhamad.m.amar, farid_istql, thesuburbmommy",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,21,64,2.04,159.0,157.0,"harun.arsy, zaiemathif_, justaxenn",5,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,22,62,1.97,130.0,137.0,"sinarxrey, sadnaznr, aku.ehann",8,0,"T0: Tools, Coding, Agent & Bisnis AI",87.5
+Q2_2026,23,61,1.94,164.0,178.0,"rekapwa, _ryanpp27, ariya114",9,0,"T0: Tools, Coding, Agent & Bisnis AI",88.9
+Q2_2026,24,60,1.91,140.0,133.0,"pengangguranpremium31, mushonnip.id, muhammadroyyan_",9,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,25,56,1.78,142.0,146.0,"andretansil, dwindown, candrapinuyut",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,26,55,1.75,142.0,144.0,"joyminism, sgtkuncoro, yusufazzaam",12,0,"T0: Tools, Coding, Agent & Bisnis AI",83.3
+Q2_2026,27,54,1.72,158.0,153.0,"setopratamacom, diatherman, maggotscorps",15,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,28,51,1.62,97.0,98.0,"playonteros, william.dsgn, dualiivaa",2,0,"T0: Tools, Coding, Agent & Bisnis AI",50.0
+Q2_2026,29,49,1.56,125.0,125.0,"yourweebsfriends, hielmix, bangteknoding",4,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q2_2026,30,46,1.46,138.0,146.0,"bimosept, imamkusniadi, irvan.mz",6,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,31,44,1.4,96.0,97.0,"belajardesainlagi, garry_fishy, tinggiamatsih",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,32,40,1.27,95.0,93.0,"just.richd, cadricad, hanifdean",11,0,"T0: Tools, Coding, Agent & Bisnis AI",90.9
+Q2_2026,33,37,1.18,119.0,111.0,"fawzi.r_, bayx.k, pm.mahdy",8,0,"T0: Tools, Coding, Agent & Bisnis AI",87.5
+Q2_2026,34,34,1.08,70.0,71.0,"ismiranthifa, mahejenk, yobinagoya",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,35,32,1.02,37.0,37.0,"rumpi_gosip, rahard, muh.lasin.3990",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,36,30,0.96,46.0,47.0,"cultivativ, moh_fauzan05, switch.kiw",3,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,37,27,0.86,52.0,56.0,"xtigmate, rahmaut, goldiethebeloved",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,38,26,0.83,56.0,58.0,"r_pradana84, redjaa__, jordiirsandi",4,0,"T0: Tools, Coding, Agent & Bisnis AI",75.0
+Q2_2026,39,23,0.73,28.0,28.0,"samueltj1, ahreum28, lul_mied",4,3,T3: Tutorial & Prompt Foto/Gambar (ID),100.0
+Q2_2026,40,21,0.67,26.0,26.0,"reakritz18, dylan_wab, shigeaoyama",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,41,20,0.64,55.0,54.0,"mhbibur, putranainggolan27, bismillah021994",2,-1,Outlier,50.0
+Q2_2026,42,17,0.54,49.0,48.0,"alif_rmdhn_nan, syahrizal_alisadikin, davidalfasunarna",3,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,43,15,0.48,39.0,43.0,"novn_, pengedarsepeda, yudaferrymahendra",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,44,15,0.48,38.0,37.0,"clarifei, aisusers, banuprsetya",9,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,45,11,0.35,30.0,30.0,"thefalseprophetwillo, asrihakiki, feyforfight",1,-1,Outlier,100.0
+Q2_2026,46,10,0.32,14.0,14.0,"fakta_hub, klukita5, adwid",2,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,47,9,0.29,8.0,8.0,"wawasanpojok, bachrudin598, daddy_of_family",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,48,9,0.29,22.0,22.0,"anzhulabs, asiaputraedd, auladi1999",1,-1,Outlier,100.0
+Q2_2026,49,8,0.25,20.0,20.0,"aliah.usman.75, aminaska92, oktafikurahmania_",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,50,8,0.25,22.0,22.0,"routers9_id, xdhrdh, scalebananafor",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,51,7,0.22,8.0,8.0,"mkbijaksana, edrick.theo, azimmuzakki",2,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,52,6,0.19,14.0,14.0,"mushlih_san, fudfadfit, hansfarali",1,-1,Outlier,100.0
+Q2_2026,53,6,0.19,13.0,13.0,"jonathansutjiono, cbalurama, fajar_bahari_",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,54,6,0.19,20.0,20.0,"ianxplore_, snthrlngcw, christonove",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,55,6,0.19,6.0,6.0,"masgunawan1547, muttiahrochelle, rodok.soak",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,56,5,0.16,4.0,4.0,"narasigaruda, amin.widjaja888, kosriezamhari",2,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0
+Q2_2026,57,5,0.16,4.0,4.0,"quantumm.ai, _novera, krovidas",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,58,5,0.16,7.0,7.0,"ogisigitp, hendra.insta, jauhari",1,0,"T0: Tools, Coding, Agent & Bisnis AI",100.0
+Q2_2026,59,5,0.16,4.0,4.0,"gnfi, abujiwa, happynurw",1,1,"T1: Wacana Umum, Etika, Pendidikan & Berita AI",100.0

@@ -1,0 +1,21 @@
+{
+  "umap": {
+    "n_neighbors": 28,
+    "n_components": 7,
+    "min_dist": 0.05686219361802021,
+    "metric": "cosine"
+  },
+  "hdbscan": {
+    "min_cluster_size": 40,
+    "min_samples": 3,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom"
+  },
+  "tuning_metrics": {
+    "coherence_cv": 0.5702,
+    "topic_diversity": 0.82,
+    "outlier_ratio": 0.05827505827505827,
+    "balanced_score": 0.6921806839270307
+  },
+  "selected_trial": 17
+}

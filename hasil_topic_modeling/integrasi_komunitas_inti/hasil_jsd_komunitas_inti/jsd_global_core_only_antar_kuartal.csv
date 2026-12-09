@@ -1,0 +1,6 @@
+﻿quarter_awal,quarter_akhir,jumlah_dokumen_awal,jumlah_dokumen_akhir,jsd_core_only,metrik
+Q1_2025,Q2_2025,146,195,0.045887254505305286,Jensen-Shannon Divergence (base 2)
+Q2_2025,Q3_2025,195,147,0.10526202920917416,Jensen-Shannon Divergence (base 2)
+Q3_2025,Q4_2025,147,234,0.047106022015007465,Jensen-Shannon Divergence (base 2)
+Q4_2025,Q1_2026,234,135,0.060970810590567304,Jensen-Shannon Divergence (base 2)
+Q1_2026,Q2_2026,135,282,0.03595713624722574,Jensen-Shannon Divergence (base 2)

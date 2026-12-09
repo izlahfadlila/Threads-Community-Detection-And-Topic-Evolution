@@ -1,0 +1,10 @@
+{
+  "model_name": "intfloat/multilingual-e5-base",
+  "use_e5_prefix": true,
+  "jumlah_dokumen": 3003,
+  "embedding_shape": [
+    3003,
+    768
+  ],
+  "fingerprint": "215a5e28fe4fa16179799c5a45876759f277a2409922e85ade052c90b77919a0"
+}

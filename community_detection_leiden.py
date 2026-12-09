@@ -20,7 +20,6 @@ RESOLUTION_PARAMETER = 1.0
 RANDOM_SEED = 42
 N_ITERATIONS = -1
 
-
 # ============================================================
 # MEMBACA GRAPH DAN MENJALANKAN LEIDEN
 # ============================================================

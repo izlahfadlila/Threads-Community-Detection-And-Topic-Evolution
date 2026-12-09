@@ -1,0 +1,15 @@
+﻿quarter,username,community_id,in_strength,out_strength,pagerank,betweenness_normalized,frekuensi_menang_rank1,stabilitas_rank1,frekuensi_top3,stabilitas_top3,frekuensi_top5,stabilitas_top5,frekuensi_top10,stabilitas_top10,mean_rank,std_rank,best_rank,worst_rank,mean_kol_score,kategori_stabilitas
+Q1_2025,ariya114,1,50.0,55.0,0.021731,0.005326,14,0.56,22,0.88,25,1.0,25,1.0,1.76,1.2,1,5,0.5747,Stabil (Konsisten Top 5)
+Q1_2025,bryanperdana_,0,162.0,4.0,0.016008,0.0006,6,0.24,20,0.8,23,0.92,25,1.0,2.64,1.52,1,6,0.4801,Stabil (Konsisten Top 5)
+Q1_2025,saprilpobud,6,37.0,2.0,0.049627,0.000231,5,0.2,22,0.88,25,1.0,25,1.0,2.52,0.96,1,4,0.4354,Stabil (Konsisten Top 5)
+Q1_2025,amalialuvi,3,55.0,22.0,0.02817,0.000575,0,0.0,0,0.0,20,0.8,25,1.0,5.04,0.61,4,6,0.3433,Stabil (Konsisten Top 5)
+Q1_2025,hanifmuh_,2,61.0,2.0,0.032235,6.5e-05,0,0.0,4,0.16,19,0.76,25,1.0,4.6,1.44,3,8,0.3533,Cukup Stabil (Konsisten Top 10)
+Q1_2025,eznafii,6,2.0,1.0,0.04237,0.0,0,0.0,4,0.16,6,0.24,20,0.8,7.28,2.99,2,12,0.2988,Cukup Stabil (Konsisten Top 10)
+Q1_2025,stampeedevash,13,8.0,6.0,0.001905,0.002859,0,0.0,3,0.12,6,0.24,7,0.28,12.12,6.31,2,26,0.201,Sensitif terhadap Bobot
+Q1_2025,anferneeck,9,35.0,52.0,0.020759,0.000976,0,0.0,0,0.0,1,0.04,23,0.92,7.88,1.62,5,12,0.2746,Cukup Stabil (Konsisten Top 10)
+Q1_2025,arifnovianto_id,7,48.0,12.0,0.024201,0.000287,0,0.0,0,0.0,0,0.0,25,1.0,7.16,1.11,6,10,0.2838,Cukup Stabil (Konsisten Top 10)
+Q1_2025,kanankiriwow,8,46.0,4.0,0.021579,9.1e-05,0,0.0,0,0.0,0,0.0,18,0.72,9.64,1.89,7,15,0.2496,Sensitif terhadap Bobot
+Q1_2025,domswp,5,30.0,2.0,0.026473,5.6e-05,0,0.0,0,0.0,0,0.0,20,0.8,9.8,1.58,7,14,0.2487,Cukup Stabil (Konsisten Top 10)
+Q1_2025,giovanni_gallinaa,4,34.0,8.0,0.022516,0.000177,0,0.0,0,0.0,0,0.0,7,0.28,10.92,1.04,9,13,0.2366,Sensitif terhadap Bobot
+Q1_2025,ghofarmoh_,2,2.0,1.0,0.027587,0.0,0,0.0,0,0.0,0,0.0,3,0.12,13.12,2.33,9,19,0.1955,Sensitif terhadap Bobot
+Q1_2025,billydolmen,13,10.0,14.0,0.004965,0.001187,0,0.0,0,0.0,0,0.0,2,0.08,16.28,3.32,7,21,0.1256,Sensitif terhadap Bobot

@@ -1,408 +1,354 @@
-
 import pandas as pd
 from pathlib import Path
-import re
-
 
 # ============================================================
-# 1. KONFIGURASI FOLDER
+# 1. KONFIGURASI FOLDER DAN FILE
 # ============================================================
 
+# Jika script berada di folder "Preprocessing Projek", sedangkan
+# "hasil_cleaning" berada satu tingkat di atasnya, gunakan .parent.parent.
+# Jika keduanya berada dalam folder yang sama, gunakan .parent.
 BASE_DIR = Path(__file__).resolve().parent
 
-INPUT_DIR = BASE_DIR / "hasil_cleaning"
-OUTPUT_DIR = BASE_DIR / "hasil_network"
-
+CLEANING_DIR = BASE_DIR / "hasil_filter_unrelevan"
+OUTPUT_DIR = BASE_DIR / "hasil_interaksi"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+QUARTERS = {
+    "Q3_2025": {
+        "comments": "comments_Q3_2025_cleaned.csv",
+        "replies": "replies_Q3_2025_cleaned.csv"
+    },
+    "Q4_2025": {
+        "comments": "comments_Q4_2025_cleaned.csv",
+        "replies": "replies_Q4_2025_cleaned.csv"
+    }
+}
 
-# ============================================================
-# 2. MEMBACA FILE CSV
-# ============================================================
-
-def read_csv_file(file_path):
-    """
-    Membaca file CSV hasil cleaning.
-    Seluruh kolom dibaca sebagai string agar ID dan username
-    tidak berubah format.
-    """
-
-    try:
-        df = pd.read_csv(
-            file_path,
-            dtype=str,
-            keep_default_na=False,
-            encoding="utf-8-sig"
-        )
-
-        return df
-
-    except Exception as e:
-        raise RuntimeError(
-            f"Gagal membaca file {file_path.name}: {e}"
-        )
+# Bobot tetap untuk setiap tipe interaksi
+COMMENT_WEIGHT = 1.0
+REPLY_WEIGHT = 2.0
 
 
 # ============================================================
-# 3. MENGIDENTIFIKASI QUARTER DARI NAMA FILE
+# 2. FUNGSI MEMBACA DATA
 # ============================================================
 
-def extract_quarter(file_path):
-    """
-    Mengambil informasi quarter dari nama file.
+def read_data(file_path):
+    if not file_path.exists():
+        print(f"FILE TIDAK DITEMUKAN: {file_path}")
+        return None
 
-    Contoh:
-    comments_Q3_2025_cleaned.csv
-    -> Q3_2025
-    """
-
-    match = re.search(
-        r"_(Q[1-4]_\d{4})_cleaned\.csv$",
-        file_path.name,
-        flags=re.IGNORECASE
+    return pd.read_csv(
+        file_path,
+        dtype=str,
+        keep_default_na=False,
+        encoding="utf-8-sig"
     )
 
-    if match:
-        return match.group(1).upper()
-
-    return None
-
 
 # ============================================================
-# 4. MENGAMBIL HUBUNGAN DARI COMMENTS
+# 3. MEMBENTUK EDGE COMMENTS DAN REPLIES
 # ============================================================
 
-def extract_comment_edges(df):
-    """
-    Mengambil hubungan antar-user dari dataset comments.
-
-    Source = author_username
-    Target = post_author_username
-    """
-
+def create_comment_edges(df):
     required_columns = [
         "author_username",
         "post_author_username"
     ]
 
-    for column in required_columns:
-        if column not in df.columns:
+    for col in required_columns:
+        if col not in df.columns:
             raise ValueError(
-                f"Kolom '{column}' tidak ditemukan pada dataset comments."
+                f"Kolom '{col}' tidak ditemukan pada data comments."
             )
 
-    edges = df[
-        ["author_username", "post_author_username"]
-    ].copy()
-
-    edges.columns = ["source", "target"]
-
+    edges = df[required_columns].copy()
+    edges.columns = ["Source", "Target"]
+    edges["Interaction_Type"] = "comment"
     return edges
 
 
-# ============================================================
-# 5. MENGAMBIL HUBUNGAN DARI REPLIES
-# ============================================================
-
-def extract_reply_edges(df):
-    """
-    Mengambil hubungan antar-user dari dataset replies.
-
-    Source = author_username
-    Target = comment_author_username
-    """
-
+def create_reply_edges(df):
     required_columns = [
         "author_username",
         "comment_author_username"
     ]
 
-    for column in required_columns:
-        if column not in df.columns:
+    for col in required_columns:
+        if col not in df.columns:
             raise ValueError(
-                f"Kolom '{column}' tidak ditemukan pada dataset replies."
+                f"Kolom '{col}' tidak ditemukan pada data replies."
             )
 
-    edges = df[
-        ["author_username", "comment_author_username"]
-    ].copy()
-
-    edges.columns = ["source", "target"]
-
+    edges = df[required_columns].copy()
+    edges.columns = ["Source", "Target"]
+    edges["Interaction_Type"] = "reply"
     return edges
 
 
 # ============================================================
-# 6. MEMBERSIHKAN DAN MENGGABUNGKAN EDGE
+# 4. MEMBERSIHKAN EDGE DAN MENGHITUNG SELF-LOOP
 # ============================================================
 
-def prepare_edges(comment_edges, reply_edges):
-    """
-    Menggabungkan hubungan dari comments dan replies.
+def prepare_interactions(comments_df, replies_df):
+    comment_edges = create_comment_edges(comments_df)
+    reply_edges = create_reply_edges(replies_df)
 
-    Kemudian:
-    - Menghapus username kosong.
-    - Menghapus self-loop.
-    - Menghitung Weight berdasarkan pasangan Source-Target.
-    """
-
-    # Menggabungkan seluruh interaksi
-    edges = pd.concat(
+    all_edges = pd.concat(
         [comment_edges, reply_edges],
         ignore_index=True
     )
 
-    total_interactions = len(edges)
+    all_edges["Source"] = all_edges["Source"].astype(str).str.strip()
+    all_edges["Target"] = all_edges["Target"].astype(str).str.strip()
 
-    # Menghapus spasi di awal dan akhir username
-    edges["source"] = edges["source"].str.strip()
-    edges["target"] = edges["target"].str.strip()
-
-    # Menghapus interaksi dengan username kosong
-    empty_mask = (
-        edges["source"].eq("")
-        | edges["target"].eq("")
+    # Hapus baris dengan username kosong
+    valid_mask = (
+        all_edges["Source"].ne("") &
+        all_edges["Target"].ne("")
     )
+    invalid_username_rows = int((~valid_mask).sum())
+    all_edges = all_edges.loc[valid_mask].copy()
 
-    empty_count = int(empty_mask.sum())
+    # Hitung self-loop per tipe interaksi, lalu keluarkan dari jaringan
+    self_loop_mask = all_edges["Source"].eq(all_edges["Target"])
 
-    edges = edges.loc[~empty_mask].copy()
-
-    # Menghapus self-loop
-    self_loop_mask = (
-        edges["source"] == edges["target"]
-    )
-
-    self_loop_count = int(self_loop_mask.sum())
-
-    edges = edges.loc[~self_loop_mask].copy()
-
-    # Menghitung Weight untuk setiap pasangan Source-Target
-    edge_list = (
-        edges
-        .groupby(
-            ["source", "target"],
-            as_index=False
-        )
+    self_loop_summary = (
+        all_edges.loc[self_loop_mask]
+        .groupby("Interaction_Type")
         .size()
-        .rename(columns={"size": "weight"})
+        .to_dict()
     )
 
-    # Mengurutkan hasil berdasarkan Source dan Target
-    edge_list = edge_list.sort_values(
-        by=["source", "target"]
+    self_loop_comment = int(self_loop_summary.get("comment", 0))
+    self_loop_reply = int(self_loop_summary.get("reply", 0))
+
+    valid_non_self = all_edges.loc[~self_loop_mask].copy()
+
+    return (
+        valid_non_self,
+        invalid_username_rows,
+        self_loop_comment,
+        self_loop_reply
+    )
+
+
+# ============================================================
+# 5. MENGHITUNG WEIGHT GABUNGAN KOMENTAR DAN REPLY
+# ============================================================
+
+def aggregate_weighted_network(valid_edges):
+    # Hitung frekuensi komentar dan reply secara terpisah
+    detail = (
+        valid_edges
+        .groupby(["Source", "Target", "Interaction_Type"])
+        .size()
+        .unstack(fill_value=0)
+        .reset_index()
+    )
+
+    # Pastikan kedua kolom tersedia
+    if "comment" not in detail.columns:
+        detail["comment"] = 0
+
+    if "reply" not in detail.columns:
+        detail["reply"] = 0
+
+    detail = detail.rename(columns={
+        "comment": "Comment_Count",
+        "reply": "Reply_Count"
+    })
+
+    detail["Comment_Count"] = detail["Comment_Count"].astype(int)
+    detail["Reply_Count"] = detail["Reply_Count"].astype(int)
+
+    # Hitung kontribusi bobot setiap tipe interaksi
+    # Weight akhir = (jumlah komentar x 1) + (jumlah reply x 2)
+    detail["Weight"] = (
+        detail["Comment_Count"] * COMMENT_WEIGHT
+        + detail["Reply_Count"] * REPLY_WEIGHT
+    )
+
+    detail = detail[
+        ["Source", "Target", "Comment_Count", "Reply_Count", "Weight"]
+    ].sort_values(
+        by=["Weight", "Source", "Target"],
+        ascending=[False, True, True]
     ).reset_index(drop=True)
 
-    # Memastikan Weight berupa integer
-    edge_list["weight"] = edge_list["weight"].astype(int)
+    # File output ini sekaligus menjadi input iGraph dan Leiden.
+    network = detail.copy()
 
-    statistics = {
-        "total_interactions": total_interactions,
-        "empty_removed": empty_count,
-        "self_loop_removed": self_loop_count,
-        "valid_interactions": len(edges),
-        "unique_edges": len(edge_list)
-    }
-
-    return edge_list, statistics
+    return network, detail
 
 
 # ============================================================
-# 7. MEMPROSES SATU QUARTER
+# 6. MEMBENTUK INTERACTION NETWORK PER KUARTAL
 # ============================================================
 
-def process_quarter(quarter, comment_file, reply_file):
-    """
-    Memproses comments dan replies pada satu quarter,
-    kemudian menghasilkan Weighted Edge List.
-    """
+def create_interaction_network(comments_df, replies_df, quarter):
+    print("\nMembentuk interaction network:", quarter)
 
-    print("\n" + "=" * 60)
-    print(f"MEMPROSES QUARTER: {quarter}")
-    print("=" * 60)
+    (
+        valid_edges,
+        invalid_username_rows,
+        self_loop_comment,
+        self_loop_reply
+    ) = prepare_interactions(comments_df, replies_df)
 
-    # Membaca dataset comments
-    print(f"Membaca: {comment_file.name}")
+    network, detail = aggregate_weighted_network(valid_edges)
 
-    comments_df = read_csv_file(comment_file)
+    total_comments = int(detail["Comment_Count"].sum())
+    total_replies = int(detail["Reply_Count"].sum())
+    total_interactions = total_comments + total_replies
 
-    # Membaca dataset replies
-    print(f"Membaca: {reply_file.name}")
+    total_edges = len(network)
 
-    replies_df = read_csv_file(reply_file)
+    if total_edges > 0:
+        total_nodes = len(
+            set(network["Source"]) | set(network["Target"])
+        )
+    else:
+        total_nodes = 0
 
-    # Ekstraksi hubungan antar-user
-    comment_edges = extract_comment_edges(comments_df)
-    reply_edges = extract_reply_edges(replies_df)
+    total_comment_weight = float(
+        detail["Comment_Count"].sum() * COMMENT_WEIGHT
+    )
+    total_reply_weight = float(
+        detail["Reply_Count"].sum() * REPLY_WEIGHT
+    )
+    total_weight = float(detail["Weight"].sum())
 
-    print("\nJumlah interaksi awal:")
-    print(f"Comments : {len(comment_edges)}")
-    print(f"Replies  : {len(reply_edges)}")
-
-    # Menggabungkan dan menghitung Weight
-    edge_list, stats = prepare_edges(
-        comment_edges,
-        reply_edges
+    # Satu file output dengan lima kolom yang diminta.
+    # File ini juga menjadi input untuk iGraph dan Leiden.
+    network_file = (
+        OUTPUT_DIR / f"interaction_network_{quarter}.csv"
     )
 
-    # Menyimpan hasil
-    output_file = OUTPUT_DIR / f"edge_list_{quarter}.csv"
-
-    edge_list.to_csv(
-        output_file,
+    network.to_csv(
+        network_file,
         index=False,
         encoding="utf-8-sig"
     )
 
-    # Menampilkan ringkasan
-    print("\nHasil pemrosesan:")
-    print(f"Total interaksi awal       : {stats['total_interactions']}")
-    print(f"Username kosong dihapus    : {stats['empty_removed']}")
-    print(f"Self-loop dihapus          : {stats['self_loop_removed']}")
-    print(f"Interaksi valid            : {stats['valid_interactions']}")
-    print(f"Jumlah edge unik           : {stats['unique_edges']}")
+    result = {
+        "quarter": quarter,
+        "comment_weight": COMMENT_WEIGHT,
+        "reply_weight": REPLY_WEIGHT,
+        "valid_comments": total_comments,
+        "valid_replies": total_replies,
+        "total_interactions_without_self_loops": total_interactions,
+        "self_loop_comments_excluded": self_loop_comment,
+        "self_loop_replies_excluded": self_loop_reply,
+        "rows_with_blank_username_excluded": invalid_username_rows,
+        "unique_edges": total_edges,
+        "unique_nodes": total_nodes,
+        "total_comment_weight": total_comment_weight,
+        "total_reply_weight": total_reply_weight,
+        "total_weight": total_weight,
+        "network_file": str(network_file)
+    }
 
-    print(f"\nFile berhasil disimpan:")
-    print(output_file)
+    print("\nRINGKASAN INTERACTION NETWORK")
+    print("-" * 50)
+    print("Kuartal                         :", quarter)
+    print("Bobot komentar                  :", COMMENT_WEIGHT)
+    print("Bobot reply                     :", REPLY_WEIGHT)
+    print("Jumlah komentar valid           :", total_comments)
+    print("Jumlah reply valid              :", total_replies)
+    print("Self-loop komentar dikeluarkan  :", self_loop_comment)
+    print("Self-loop reply dikeluarkan     :", self_loop_reply)
+    print("Baris username kosong           :", invalid_username_rows)
+    print("Jumlah unique edges             :", total_edges)
+    print("Jumlah unique nodes             :", total_nodes)
+    print("Total kontribusi bobot komentar :", total_comment_weight)
+    print("Total kontribusi bobot reply    :", total_reply_weight)
+    print("Total weight                    :", total_weight)
+    print("File network                    :", network_file)
 
-    return stats
+    return result
 
 
 # ============================================================
-# 8. PROGRAM UTAMA
+# 7. PROGRAM UTAMA
 # ============================================================
 
 def main():
+    print("=" * 65)
+    print(" PEMBENTUKAN HETEROGENEOUS WEIGHTED INTERACTION NETWORK THREADS")
+    print("=" * 65)
 
-    print("=" * 60)
-    print("PEMBENTUKAN WEIGHTED EDGE LIST")
-    print("PROJECT ANALISIS MEDIA SOSIAL")
-    print("=" * 60)
+    print("\nBobot interaksi yang digunakan:")
+    print(f"Komentar = {COMMENT_WEIGHT}")
+    print(f"Reply    = {REPLY_WEIGHT}")
+    print("\nPilih kuartal:")
+    print("1. Q3_2025")
+    print("2. Q4_2025")
+    print("3. ALL (Q3 dan Q4)")
 
-    # Memastikan folder input tersedia
-    if not INPUT_DIR.exists():
-        print(
-            f"\nERROR: Folder input tidak ditemukan: {INPUT_DIR}"
-        )
+    choice = input("\nMasukkan pilihan: ").strip().upper()
+
+    if choice == "1":
+        selected_quarters = ["Q3_2025"]
+    elif choice == "2":
+        selected_quarters = ["Q4_2025"]
+    elif choice in ["3", "ALL"]:
+        selected_quarters = ["Q3_2025", "Q4_2025"]
+    else:
+        print("\nPilihan tidak valid.")
         return
 
-    # Mencari seluruh file comments dan replies
-    comment_files = sorted(
-        INPUT_DIR.glob("comments_*_cleaned.csv")
-    )
+    results = []
 
-    reply_files = sorted(
-        INPUT_DIR.glob("replies_*_cleaned.csv")
-    )
+    for quarter in selected_quarters:
+        print("\n" + "=" * 65)
+        print("MEMPROSES:", quarter)
+        print("=" * 65)
 
-    # Membuat pemetaan file berdasarkan quarter
-    comments_by_quarter = {}
-    replies_by_quarter = {}
+        files = QUARTERS[quarter]
 
-    for file in comment_files:
-        quarter = extract_quarter(file)
-
-        if quarter:
-            if quarter in comments_by_quarter:
-                raise ValueError(
-                    f"Lebih dari satu file comments ditemukan "
-                    f"untuk {quarter}."
-                )
-
-            comments_by_quarter[quarter] = file
-
-    for file in reply_files:
-        quarter = extract_quarter(file)
-
-        if quarter:
-            if quarter in replies_by_quarter:
-                raise ValueError(
-                    f"Lebih dari satu file replies ditemukan "
-                    f"untuk {quarter}."
-                )
-
-            replies_by_quarter[quarter] = file
-
-    # Mengidentifikasi quarter yang tersedia
-    all_quarters = sorted(
-        set(comments_by_quarter)
-        | set(replies_by_quarter)
-    )
-
-    if not all_quarters:
-        print(
-            "\nERROR: Tidak ditemukan file comments atau replies "
-            "hasil cleaning."
+        comments_df = read_data(
+            CLEANING_DIR / files["comments"]
         )
-        return
 
-    print("\nQuarter yang ditemukan:")
+        replies_df = read_data(
+            CLEANING_DIR / files["replies"]
+        )
 
-    for quarter in all_quarters:
-        print(f"- {quarter}")
-
-    # Memastikan setiap quarter memiliki comments dan replies
-    missing_files = []
-
-    for quarter in all_quarters:
-
-        if quarter not in comments_by_quarter:
-            missing_files.append(
-                f"comments_{quarter}_cleaned.csv"
+        if comments_df is None or replies_df is None:
+            print(
+                f"Data {quarter} tidak lengkap. "
+                "Kuartal dilewati."
             )
+            continue
 
-        if quarter not in replies_by_quarter:
-            missing_files.append(
-                f"replies_{quarter}_cleaned.csv"
-            )
-
-    if missing_files:
-        print("\nERROR: Ada file yang belum ditemukan:")
-
-        for filename in missing_files:
-            print(f"- {filename}")
-
-        print(
-            "\nPastikan file comments dan replies "
-            "untuk setiap quarter tersedia."
+        result = create_interaction_network(
+            comments_df,
+            replies_df,
+            quarter
         )
 
-        return
+        results.append(result)
 
-    # Memproses setiap quarter
-    all_statistics = {}
-
-    for quarter in all_quarters:
-
-        stats = process_quarter(
-            quarter,
-            comments_by_quarter[quarter],
-            replies_by_quarter[quarter]
+    if results:
+        summary_df = pd.DataFrame(results)
+        summary_path = (
+            OUTPUT_DIR / "ringkasan_interaction_network.csv"
         )
-
-        all_statistics[quarter] = stats
-
-    # Ringkasan akhir
-    print("\n" + "=" * 60)
-    print("SELESAI MEMPROSES SELURUH QUARTER")
-    print("=" * 60)
-
-    print("\nRingkasan hasil:")
-
-    for quarter, stats in all_statistics.items():
-
-        print(
-            f"{quarter}: "
-            f"{stats['unique_edges']} edge unik, "
-            f"{stats['valid_interactions']} interaksi valid"
+        summary_df.to_csv(
+            summary_path,
+            index=False,
+            encoding="utf-8-sig"
         )
+        print("\nRingkasan seluruh kuartal disimpan:")
+        print(summary_path)
 
-    print(f"\nSeluruh file tersimpan di: {OUTPUT_DIR}")
+    print("\n" + "=" * 65)
+    print("PEMBENTUKAN INTERACTION NETWORK SELESAI")
+    print("=" * 65)
+    print("\nFolder hasil:", OUTPUT_DIR.resolve())
 
-
-# ============================================================
-# 9. MENJALANKAN PROGRAM
-# ============================================================
 
 if __name__ == "__main__":
     main()

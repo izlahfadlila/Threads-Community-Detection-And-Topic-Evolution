@@ -1,0 +1,6 @@
+﻿transisi,user_awal,user_tujuan,komunitas_inti_awal,komunitas_inti_tujuan,user_persisten,retensi_persen,pasangan_transisi_inti,max_shared_user,max_jaccard_inti,max_overlap_inti
+Q1_2025 -> Q2_2025,916,1499,33,37,57,6.22,33,3,0.0476,0.2
+Q2_2025 -> Q3_2025,1499,1869,37,40,86,5.74,43,8,0.0588,0.1818
+Q3_2025 -> Q4_2025,1869,9069,40,101,128,6.85,56,29,0.0714,0.3333
+Q4_2025 -> Q1_2026,9069,2204,101,67,184,2.03,105,11,0.1081,0.3478
+Q1_2026 -> Q2_2026,2204,3140,67,60,143,6.49,109,5,0.04,0.3333

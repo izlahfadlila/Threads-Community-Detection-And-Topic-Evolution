@@ -1,0 +1,24 @@
+{
+  "total_dokumen": 3003,
+  "jumlah_topik_aktif": 5,
+  "outlier_sebelum": 175,
+  "persen_outlier_sebelum": 5.83,
+  "outlier_sesudah": 175,
+  "persen_outlier_sesudah": 5.83,
+  "coherence_cv": 0.5702,
+  "topic_diversity": 0.82,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "embedding_device": "cpu",
+  "umap": {
+    "n_neighbors": 28,
+    "n_components": 7,
+    "min_dist": 0.05686219361802021,
+    "metric": "cosine"
+  },
+  "hdbscan": {
+    "min_cluster_size": 40,
+    "min_samples": 3,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom"
+  }
+}
