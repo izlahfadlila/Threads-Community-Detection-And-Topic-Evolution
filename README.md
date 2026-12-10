@@ -8,6 +8,7 @@ Proyek ini menganalisis hubungan perkembangan komunitas dan perubahan topik disk
 4. Q4 2025
 5. Q1 2026
 6. Q2 2026
+   
 Analisis terdiri atas tiga bagian yang saling melengkapi:
 - Community Evolution: membentuk dan menganalisis komunitas berdasarkan jaringan interaksi antarpengguna.
 - Topic Evolution: mengidentifikasi topik unggahan dan membandingkan distribusinya antar-kuartal.
