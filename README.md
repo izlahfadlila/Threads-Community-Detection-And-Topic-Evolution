@@ -19,7 +19,7 @@ Unit analisis untuk pemodelan topik adalah unggahan (posts). Komentar dan balasa
 Penelitian ini dilakukan melalui tiga tahapan utama, yaitu Community Evolution, Topic Evolution, dan Co-Evolution.
 <img width="7040" height="4972" alt="Arsitektur_Penelitian_Bab3" src="https://github.com/user-attachments/assets/91d3557c-8059-4eed-87a7-75fa2678ce07" />
 
-A. Community Evolution
+#### A. Community Evolution
 1. Preprocessing data interaksi.
 2. Pembentukan Edge List dan konstruksi jaringan Directed Weighted Graph per kuartal.
 3. Pengukuran Centrality (Degree, In-degree, Out-degree, In-strength, Out-strength, Betweenness, dan PageRank).
@@ -28,7 +28,7 @@ A. Community Evolution
 6. Identifikasi Key Opinion Leaders (KOL).
 7. Analisis evolusi komunitas berdasarkan Shared Users, Jaccard Similarity, dan Overlap Ratio.
 
-B. Topic Evolution
+#### B. Topic Evolution
 1. Persiapan dan preprocessing korpus unggahan.
 2. Optimasi hiperparameter menggunakan Optuna.
 3. Pemodelan topik menggunakan BERTopic.
@@ -37,7 +37,7 @@ B. Topic Evolution
 6. Analisis distribusi topik per kuartal.
 7. Analisis perubahan proporsi topik antar-kuartal.
 
-C. Co-Evolution
+#### C. Co-Evolution
 1. Integrasi hasil deteksi komunitas dan pemodelan topik.
 2. Pemetaan unggahan berdasarkan identitas pengguna dan kuartal.
 3. Analisis distribusi topik dalam komunitas inti.
