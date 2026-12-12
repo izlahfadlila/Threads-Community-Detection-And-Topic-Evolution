@@ -99,6 +99,8 @@ def detect_communities(graph_path):
     # Menambahkan Community ID ke atribut node
     graph.vs["community_id"] = membership
 
+    
+
     # --------------------------------------------------------
     # 3. Membuat Tabel Keanggotaan Komunitas
     # --------------------------------------------------------
